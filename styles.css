@@ -26,3 +26,9 @@
 .hero-poster img{display:block;width:100%;height:auto;max-width:1440px;object-fit:contain}
 .poster-skip{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);background:var(--green);color:var(--cream);padding:10px 18px;text-decoration:none;font-size:11px;font-weight:700;box-shadow:0 5px 20px #0003}
 @media(max-width:600px){.hero-poster{padding:0}.hero-poster img{width:100%;height:auto}.poster-skip{bottom:12px;font-size:9px;padding:7px 12px;white-space:nowrap}}
+
+/* Founder portrait: vertical editorial framing */
+.founder-photo{width:min(100%,350px);height:480px;max-width:350px;}
+.founder-photo img{object-fit:cover;object-position:center 18%;}
+@media(max-width:800px){.founder-photo{width:min(82%,340px);height:440px;}}
+@media(max-width:520px){.founder-photo{width:min(82%,300px);height:400px;}}
