@@ -25,9 +25,15 @@ window.addEventListener("appinstalled", () => {
 });
 
 const academyInstallButton = document.getElementById("installApp");
+const academyIsIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
+if (academyInstallButton && academyIsIos) academyInstallButton.hidden = false;
 if (academyInstallButton) {
   academyInstallButton.addEventListener("click", async () => {
-    if (!academyInstallPrompt) return;
+    if (!academyInstallPrompt) {
+      const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
+      if (isIos) alert("لتثبيت AI Academy بالعربي على iPhone أو iPad: افتح قائمة المشاركة في Safari، ثم اختر Add to Home Screen (إضافة إلى الشاشة الرئيسية).");
+      return;
+    }
     academyInstallPrompt.prompt();
     await academyInstallPrompt.userChoice;
     academyInstallPrompt = null;
