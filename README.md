@@ -1,21 +1,38 @@
 # AI Academy بالعربي
 
-Arabic-first learning platform for understanding and applying artificial intelligence.
+Arabic-first learning platform for teachers and educators.
 
 ## Brand
 - Official name: AI Academy بالعربي
 - Visual identity: Burgundy, warm Beige, Forest Green
 - Arabic RTL layout, responsive for mobile and desktop
 
-## Current homepage
-- `index.html`: homepage and metadata
-- `styles.css`: responsive visual system
-- `script.js`: mobile navigation
+## Website and app
+- `index.html`: public academy website
+- `app.html`: learning portal / app dashboard
+- `manifest.json`: installable PWA metadata
+- `service-worker.js`: offline caching and app shell
+- `offline.html`: offline fallback page
+- `styles.css` and `script.js`: shared design system and interactions
+- `phase-01.html`, `lesson-01.html`, `showcase.html`: current learning and showcase pages
+- `assets/app-icon.svg`: app icon
 
-## Before advertising
-This is the initial public-facing landing page. Learning paths are planned, not all published courses. Add verified contact details, privacy policy, and any required consent before collecting personal data or launching tracking/advertising pixels.
+## Current app status
+The PWA shell and learning-portal interface are implemented. The portal shows the planned Free and Premium learning areas, but it is currently a static front-end:
+- No student authentication or account database yet.
+- No secure Premium entitlement checks or payment processing yet.
+- No server-side course progress tracking yet.
+- Do not publish paid course files as public static assets before access control is implemented.
+
+The Premium labels in the current portal are informational only. A real paid membership requires a backend that checks access on every protected resource request.
+
+## Before launch
+- Confirm GitHub Pages is enabled under Settings → Pages and select the intended branch and folder.
+- Test the published site over HTTPS on Android and iOS.
+- Confirm the browser offers installation; on iOS use Share → Add to Home Screen.
+- Verify all images and course links.
+- Add a privacy policy and verified contact details before collecting personal data.
+- Add a backend and secure membership provider before accepting payments or publishing Premium-only materials.
 
 ## Hosting
-Static site intended for GitHub Pages. This version has no backend, login, student accounts, progress tracking, or data collection.
-
-To publish: open repository Settings → Pages, choose Deploy from a branch, select `main` and `/(root)`, then Save. Wait for GitHub Pages to publish and verify the provided URL on mobile and desktop.
+This is a static site intended for GitHub Pages. GitHub Pages serves the website and PWA shell; it does not provide authentication, a database, protected paid content, or payment processing.
