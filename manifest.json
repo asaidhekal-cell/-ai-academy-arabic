@@ -1,0 +1,22 @@
+{
+  "id": "./app.html",
+  "name": "AI Academy بالعربي",
+  "short_name": "AI Academy",
+  "description": "منصة تعليمية للمعلمين لتعلم تطبيقات الذكاء الاصطناعي في التعليم.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf7f0",
+  "theme_color": "#4a1724",
+  "icons": [
+    {
+      "src": "assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
