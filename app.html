@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4a1724">
+<meta name="description" content="بوابة التعلم الخاصة بـ AI Academy بالعربي للمعلمين.">
+<title>بوابة الأكاديمية | AI Academy بالعربي</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+.app-wrap{max-width:1120px;margin:auto;padding:42px 6% 80px}
+.app-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:30px}
+.app-top a{color:var(--wine);text-decoration:none;font-size:12px;font-weight:700}
+.app-hero{background:var(--wine);color:var(--cream);padding:34px;border-radius:4px;position:relative;overflow:hidden}
+.app-hero:after{content:"AI";position:absolute;left:4%;top:-52px;font:190px var(--serif);color:#ffffff0b;pointer-events:none}
+.app-hero .eyebrow{color:#d5b58e}.app-hero h1{font-size:clamp(29px,5vw,48px);line-height:1.45;margin:8px 0}.app-hero p{max-width:680px;color:#e2d5c8;font-size:12px;line-height:2.2}
+.app-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.app-actions a,.app-actions button{border:1px solid #d5b58e;padding:10px 15px;background:transparent;color:var(--cream);font:600 11px var(--sans);text-decoration:none;cursor:pointer}.app-actions .solid{background:var(--cream);color:var(--wine);border-color:var(--cream)}
+.app-section{margin-top:36px}.app-heading{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:16px}.app-heading h2{margin:0;color:var(--green);font-size:23px}.app-heading p{margin:0;color:var(--muted);font-size:10px}
+.app-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.app-card{background:#fffdf8;border:1px solid var(--line);padding:20px;min-height:185px;display:flex;flex-direction:column;align-items:flex-start}
+.app-card .tag{position:static;background:transparent;border:0;padding:0;color:var(--green);font-size:9px;font-weight:700}
+.app-card h3{color:var(--wine);font-size:16px;margin:12px 0 5px}.app-card p{font-size:11px;color:var(--muted);line-height:2;margin:0 0 14px}
+.app-card a{margin-top:auto;color:var(--wine);font-size:11px;font-weight:700;text-decoration:none}
+.app-card.premium{background:#f0e7d9;border-color:#cbb99e}.app-card.premium .tag{color:#88633d}
+.status-note{border-right:3px solid var(--green);background:#edf0e9;padding:14px 16px;color:#465348;font-size:11px;line-height:2;margin-top:24px}
+.app-foot{margin-top:42px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.app-grid{grid-template-columns:1fr 1fr}.app-hero{padding:25px}.app-heading{align-items:start;flex-direction:column}}
+@media(max-width:480px){.app-grid{grid-template-columns:1fr}.app-wrap{padding:25px 5% 55px}.app-top{align-items:flex-start;flex-direction:column}.app-hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="topline">AI ACADEMY بالعربي · LEARNING PORTAL</div>
+<div class="app-wrap">
+  <div class="app-top">
+    <a class="brand" href="index.html"><span class="logo">AI</span><span>AI Academy <b>بالعربي</b></span></a>
+    <a href="index.html">العودة إلى الموقع الرئيسي ←</a>
+  </div>
+  <section class="app-hero">
+    <div class="eyebrow">YOUR PROFESSIONAL LEARNING SPACE</div>
+    <h1>أهلاً بيك في أكاديميتك.</h1>
+    <p>مساحة تعليمية مخصصة للمعلمين لتعلّم استخدام الذكاء الاصطناعي في التدريس والتخطيط وصناعة المحتوى التعليمي. ابدأ بالمسار المتاح، وتابع إطلاق الدروس الجديدة من هنا.</p>
+    <div class="app-actions">
+      <a class="solid" href="phase-01.html">ابدأ استكشاف المنهج</a>
+      <button id="installApp" type="button" hidden>تثبيت التطبيق على الموبايل</button>
+    </div>
+  </section>
+  <section class="app-section">
+    <div class="app-heading"><h2>مسارات التعلم · Learning Paths</h2><p>محتوى تدريبي للمعلمين من مختلف المواد والمراحل.</p></div>
+    <div class="app-grid">
+      <article class="app-card">
+        <span class="tag">FREE ACCESS · متاح</span>
+        <h3>مدخل إلى الأكاديمية</h3>
+        <p>تعرّف على منهج الأكاديمية وطريقة تحويل أدوات AI إلى تطبيقات تعليمية عملية.</p>
+        <a href="phase-01.html">استكشف المسار ←</a>
+      </article>
+      <article class="app-card">
+        <span class="tag">FIRST TRACK · SCIENCE</span>
+        <h3>Science Track</h3>
+        <p>أول نموذج تطبيقي لتوظيف الذكاء الاصطناعي في شرح العلوم وإنتاج الموارد التعليمية.</p>
+        <a href="phase-01.html">عرض المنهج ←</a>
+      </article>
+      <article class="app-card premium">
+        <span class="tag">PREMIUM · قريباً</span>
+        <h3>المكتبة المتقدمة</h3>
+        <p>دروس متقدمة، ملفات تدريب، ومشروعات تطبيقية للأعضاء المشتركين.</p>
+        <a href="#membership">تفاصيل العضوية ↓</a>
+      </article>
+    </div>
+  </section>
+  <section class="app-section">
+    <div class="app-heading"><h2>مكتبة التعلم · Learning Library</h2><p>الأقسام الأساسية داخل تجربة الأكاديمية.</p></div>
+    <div class="app-grid">
+      <article class="app-card"><span class="tag">LESSONS</span><h3>الفيديوهات والدروس</h3><p>شروحات منظمة وتطبيقات خطوة بخطوة.</p><a href="phase-01.html">تصفح الدروس ←</a></article>
+      <article class="app-card"><span class="tag">RESOURCES</span><h3>ملفات وموارد التدريب</h3><p>أوراق عمل وملفات PDF ومواد مساعدة عند نشرها.</p><a href="phase-01.html">عرض الموارد ←</a></article>
+      <article class="app-card"><span class="tag">PRACTICE</span><h3>التطبيقات والاختبارات</h3><p>تدريبات قصيرة ومشروعات عملية سيتم إضافتها مع تجهيز الوحدات.</p><a href="phase-01.html">استكشف المنهج ←</a></article>
+    </div>
+  </section>
+  <section class="app-section" id="membership">
+    <div class="app-heading"><h2>العضويات · Membership</h2><p>نموذج الوصول المستهدف للأكاديمية.</p></div>
+    <div class="app-grid">
+      <article class="app-card"><span class="tag">FREE</span><h3>العضوية المجانية</h3><p>الوصول إلى المحتوى التعريفي والدروس والموارد التي يتم تحديدها كمحتوى مجاني.</p></article>
+      <article class="app-card premium"><span class="tag">PREMIUM</span><h3>العضوية المميزة</h3><p>الوصول إلى المحتوى المتقدم والملفات والمشروعات المخصصة للأعضاء بعد إطلاق نظام الاشتراك.</p></article>
+      <article class="app-card"><span class="tag">COMING NEXT</span><h3>حسابك وتقدمك</h3><p>تسجيل الدخول وحفظ تقدم التعلم سيُفعّلان بعد ربط قاعدة البيانات ونظام العضويات.</p></article>
+    </div>
+    <div class="status-note"><strong>ملاحظة مهمة:</strong> دي النسخة الأولى من واجهة التطبيق. تسجيل الدخول، حفظ التقدم، والتحقق الآمن من اشتراك Premium لم يتم تفعيلهم بعد؛ لن نطلب منك بيانات دفع أو نعرض محتوى مدفوعاً على أنه محمي قبل تجهيز النظام الخلفي.</div>
+  </section>
+  <footer class="app-foot"><span>© <span id="year"></span> AI Academy بالعربي</span><span>Empowering Teachers Through AI</span></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
