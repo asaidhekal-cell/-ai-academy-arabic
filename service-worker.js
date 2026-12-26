@@ -1,4 +1,4 @@
-const CACHE_NAME = "ai-academy-v5";
+const CACHE_NAME = "ai-academy-v6";
 const CORE_FILES = [
   "./",
   "./index.html",
@@ -10,7 +10,8 @@ const CORE_FILES = [
   "./script.js",
   "./manifest.json",
   "./offline.html",
-  "./assets/app-icon.svg"
+  "./assets/app-icon.svg",
+  "./assets/GridArt_20260805_191034880.jpg"
 ];
 
 self.addEventListener("install", event => {
