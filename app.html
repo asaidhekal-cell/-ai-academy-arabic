@@ -53,6 +53,17 @@ main{padding-top:28px}.welcome-row{display:flex;justify-content:space-between;al
 .tool-action:hover{background:var(--green);transform:translateY(-1px)}
 .tool-card>a:not(.tool-action){display:none}
 .tool-card h3{margin-bottom:6px}
+
+.training-teaser{margin:22px 0;padding:20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,#fffefa,#f1ebe1)}
+.training-teaser .eyebrow{margin-bottom:8px}
+.training-teaser h2{margin:0 0 8px;color:var(--wine);font-size:19px}
+.training-teaser p{margin:0 0 14px;color:var(--muted);font-size:12px;line-height:1.9}
+.training-open{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:12px;background:var(--wine);color:#fffefa;text-decoration:none;font-size:14px;font-weight:800}
+.training-status{display:inline-flex;padding:5px 10px;border-radius:20px;background:#eaf0e9;color:var(--green);font-size:11px;font-weight:800}
+.training-module{padding:15px;border:1px solid var(--line);border-radius:15px;background:var(--white);margin:10px 0}
+.training-module h3{margin:0 0 6px;color:var(--wine);font-size:14px}
+.training-module p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}
+.training-note{padding:14px;border-radius:14px;background:#f4eee4;color:var(--ink);font-size:12px;line-height:1.9}
 </style>
 </head>
 <body>
@@ -74,7 +85,7 @@ main{padding-top:28px}.welcome-row{display:flex;justify-content:space-between;al
 <div class="hero-copy"><div class="hero-kicker">AI-POWERED TEACHING</div><h2>خلّي الذكاء الاصطناعي يطوّر طريقة تدريسك.</h2><p>اكتشف مسارات عملية وأدوات وموارد تساعدك توظّف AI في التخطيط والشرح وصناعة المحتوى التعليمي.</p><a class="primary-link" href="phase-01.html">ابدأ التعلّم <span>←</span></a></div>
 <div class="hero-emblem"><span>AI</span></div>
 </div>
-<div class="section-head"><div><h2>استكشف الأكاديمية</h2><p>اختار القسم اللي محتاجه.</p></div><span class="eyebrow">EXPLORE</span></div>
+<section class="training-teaser" aria-label="البرامج التدريبية القادمة"><div class="eyebrow">UPCOMING TRAINING</div><span class="training-status">قريبًا — قيد الإعداد</span><h2>طوّر مهاراتك في استخدام AI في التدريس</h2><p>بنجهّز برامج تدريب عملية للمدرسين في تخطيط الدروس، إعداد التقييمات، تصميم المحتوى، وإنتاج الفيديوهات التعليمية. تفاصيل البرامج ومواعيدها هتُعلن بعد اكتمال التجهيز.</p><button class="training-open" type="button" data-view="training">تعرّف على البرامج القادمة ←</button></section><div class="section-head"><div><h2>استكشف الأكاديمية</h2><p>اختار القسم اللي محتاجه.</p></div><span class="eyebrow">EXPLORE</span></div>
 <div class="quick-grid">
 <button class="quick-card" data-view="learn"><span class="quick-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 5.5V21m4-14h8m-8 4h8"/></svg></span><strong>كورساتي</strong><small>My Learning Paths</small><span class="tap-cue">انقر هنا</span></button>
 <button class="quick-card" data-view="tools"><span class="quick-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></span><strong>أدوات AI</strong><small>AI Tools</small><span class="tap-cue">انقر هنا</span></button>
@@ -99,6 +110,16 @@ main{padding-top:28px}.welcome-row{display:flex;justify-content:space-between;al
 <a class="list-card" href="phase-01.html"><div class="quick-icon">⚗</div><div><strong>Science Track</strong><p>تطبيقات الذكاء الاصطناعي في تدريس العلوم.</p></div><span>←</span></a>
 <a class="list-card" href="phase-01.html"><div class="quick-icon">✦</div><div><strong>AI Foundations</strong><p>ابدأ بالتعرف على الأكاديمية ومفاهيم AI الأساسية.</p></div><span>←</span></a>
 <div class="notice">المسارات والدروس ستظهر هنا مع نشر المحتوى التدريبي. الروابط الحالية تقود إلى المنهج المتاح.</div></section>
+<section class="view" id="view-training">
+<div class="view-intro"><div class="eyebrow">UPCOMING TRAINING PROGRAMS</div><h1>البرامج التدريبية القادمة</h1><p>مسارات عملية قيد التطوير لمساعدة المعلمين على توظيف الذكاء الاصطناعي في التدريس.</p></div>
+<div class="training-note"><strong>التدريب غير متاح للحجز حاليًا.</strong><br>نحن نعمل على إعداد المحتوى والمواد التدريبية أولًا. لم يتم فتح التسجيل أو تحديد الأسعار والمواعيد بعد. تابع تحديثات الأكاديمية لمعرفة موعد الإعلان الرسمي.</div>
+<div class="training-module"><h3>01 · AI Foundations &amp; Prompt Engineering</h3><p>فهم أساسيات الذكاء الاصطناعي، كتابة Prompts دقيقة، والتحقق من جودة المخرجات.</p></div>
+<div class="training-module"><h3>02 · Lesson Planning &amp; Assessment</h3><p>توظيف AI في تخطيط الدروس، إعداد أوراق العمل، بناء الاختبارات، وتصميم التقييم.</p></div>
+<div class="training-module"><h3>03 · Educational Visuals &amp; Presentations</h3><p>إنشاء صور تعليمية وعروض تقديمية تساعد على تبسيط المفاهيم.</p></div>
+<div class="training-module"><h3>04 · AI Video Production</h3><p>تخطيط وإنتاج فيديوهات تعليمية باستخدام أدوات الذكاء الاصطناعي.</p></div>
+<div class="training-note"><strong>مهم:</strong> الموضوعات دي تصور مبدئي للبرامج القادمة، وقد تتغير قبل الإعلان عن أي تدريب رسمي.</div>
+<button class="training-open" type="button" data-view="home">العودة للرئيسية</button>
+</section>
 <section class="view" id="view-tools">
 <div class="view-intro"><div class="eyebrow">AI TOOLKIT</div><h1>أدوات الذكاء الاصطناعي</h1><p>دليل عملي لأفضل الأدوات التي تساعدك في تخطيط الدروس وصناعة الفيديوهات التعليمية. الروابط تفتح المواقع الرسمية مباشرة.</p></div>
 <div class="tool-callout"><strong>ابدأ من هنا</strong><p>كل أداة موضّح جنبها نوع الوصول: مجانية، أو Free Tier بحدود، أو رصيد تجريبي. راجع شروط الخطة قبل الاعتماد عليها في مشروع مدفوع.</p></div>
