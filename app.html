@@ -37,6 +37,9 @@ main{padding-top:28px}.welcome-row{display:flex;justify-content:space-between;al
 @media(max-width:760px){.app-shell{padding:0 18px 100px}.topbar{height:67px}.hero{padding:24px;border-radius:21px;min-height:190px}.hero-emblem{width:78px;height:78px;flex-basis:78px;border-radius:23px}.hero-emblem span{font-size:27px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.quick-card{min-height:130px;padding:14px}.content-grid{grid-template-columns:1fr}.section-head{margin-top:25px}.welcome-row{margin-bottom:16px}}
 @media(max-width:390px){.app-shell{padding-left:13px;padding-right:13px}.hero{padding:20px}.hero-emblem{display:none}.quick-card{min-height:123px}.brand-name{font-size:12px}.nav-item{min-width:47px;padding-inline:5px}}
 @media(min-width:761px){.bottom-nav{left:50%;right:auto;transform:translateX(-50%);width:min(680px,90vw);border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0}.view-intro{padding-top:30px}}
+
+/* Academy tools directory and original prompt library */
+.tool-callout{background:#edf1eb;border-right:3px solid var(--green);padding:14px 16px;border-radius:12px;margin:12px 0 18px;font-size:10px;line-height:2;color:#465348}.tool-callout p{margin:4px 0 0}.tool-search-wrap{margin:16px 0}.tool-search{width:100%;border:1px solid var(--line);border-radius:13px;padding:13px 15px;background:var(--white);font:11px Alexandria,Arial,sans-serif;outline:none;color:var(--ink)}.tool-search:focus{border-color:var(--gold);box-shadow:0 0 0 3px #b58b5b1a}.tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tool-card{border:1px solid var(--line);border-radius:17px;background:var(--white);padding:16px;display:flex;flex-direction:column;min-height:215px}.tool-card[hidden],.prompt-card[hidden]{display:none}.tool-card-top,.prompt-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.tool-icon{width:37px;height:37px;border-radius:12px;background:#f1ebe1;color:var(--wine);display:grid;place-items:center;font-size:12px;font-weight:800}.plan-tag{font-size:8px;font-weight:800;border-radius:30px;padding:6px 9px}.plan-tag.free{background:#e8f0e8;color:#315b3d}.plan-tag.limited{background:#f5eee1;color:#88633d}.tool-card h3{font-size:12px;color:var(--wine);margin:12px 0 5px}.tool-card p{font-size:9px;line-height:1.9;color:var(--muted);margin:0 0 9px}.tool-meta{font-size:9px;line-height:1.8;color:#625c53;margin-top:auto;padding-top:7px;border-top:1px solid var(--line)}.tool-card>a{font-size:10px;font-weight:800;color:var(--wine);text-decoration:none;margin-top:11px}.tool-category{margin-top:25px}.prompt-entry{display:flex;align-items:center;justify-content:space-between;gap:15px;background:#f2ebdf;border:1px solid #e5d8c6;border-radius:17px;padding:17px;margin-top:24px}.prompt-entry strong{font-size:11px;color:var(--wine)}.prompt-entry p{font-size:9px;line-height:1.8;color:#6f675e;margin:4px 0 0}.prompt-open,.copy-prompt{border:0;background:var(--wine);color:white;border-radius:10px;padding:10px 13px;font-size:9px;font-weight:800;white-space:nowrap}.prompt-grid{display:grid;grid-template-columns:1fr;gap:12px}.prompt-card{border:1px solid var(--line);border-radius:17px;background:var(--white);padding:16px}.prompt-type{font-size:8px;color:var(--gold);font-weight:800;letter-spacing:1px}.prompt-card h3{font-size:12px;color:var(--wine);margin:11px 0 4px}.prompt-card>p{font-size:9px;line-height:1.8;color:var(--muted);margin:0 0 10px}.prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;direction:ltr;text-align:left;background:#f7f4ed;border:1px solid #eee6da;border-radius:12px;padding:13px;color:#3c3933;font:10px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;margin:0;max-height:250px;overflow:auto}.copy-prompt.copied{background:var(--green)}@media(max-width:520px){.tool-grid{grid-template-columns:1fr}.tool-card{min-height:0}.prompt-entry{align-items:flex-start;flex-direction:column}.prompt-open{width:100%}}
 </style>
 </head>
 <body>
@@ -82,11 +85,117 @@ main{padding-top:28px}.welcome-row{display:flex;justify-content:space-between;al
 <a class="list-card" href="phase-01.html"><div class="quick-icon">⚗</div><div><strong>Science Track</strong><p>تطبيقات الذكاء الاصطناعي في تدريس العلوم.</p></div><span>←</span></a>
 <a class="list-card" href="phase-01.html"><div class="quick-icon">✦</div><div><strong>AI Foundations</strong><p>ابدأ بالتعرف على الأكاديمية ومفاهيم AI الأساسية.</p></div><span>←</span></a>
 <div class="notice">المسارات والدروس ستظهر هنا مع نشر المحتوى التدريبي. الروابط الحالية تقود إلى المنهج المتاح.</div></section>
-<section class="view" id="view-tools"><div class="view-intro"><div class="eyebrow">AI TOOLKIT</div><h1>أدوات الذكاء الاصطناعي</h1><p>مساحة منظمة لأدوات المعلم الرقمية. سيتم إضافة الأدوات وشروحات استخدامها تدريجياً.</p></div>
-<div class="list-card"><div class="quick-icon">✧</div><div><strong>AI for Lesson Planning</strong><p>أدوات تخطيط الدروس وتحضير الأنشطة.</p></div><span>قريباً</span></div>
-<div class="list-card"><div class="quick-icon">▣</div><div><strong>AI Video Creation</strong><p>أدوات إنتاج الفيديو والشرح المرئي.</p></div><span>قريباً</span></div>
-<div class="list-card"><div class="quick-icon">⌘</div><div><strong>Prompt Library</strong><p>Prompts جاهزة للاستخدام في التدريس.</p></div><span>قريباً</span></div></section>
-<section class="view" id="view-resources"><div class="view-intro"><div class="eyebrow">LEARNING LIBRARY</div><h1>المكتبة والموارد</h1><p>مكان واحد لملفات التدريب وأوراق العمل والمواد المساعدة.</p></div>
+<section class="view" id="view-tools">
+<div class="view-intro"><div class="eyebrow">AI TOOLKIT</div><h1>أدوات الذكاء الاصطناعي</h1><p>دليل عملي لأفضل الأدوات التي تساعدك في تخطيط الدروس وصناعة الفيديوهات التعليمية. الروابط تفتح المواقع الرسمية مباشرة.</p></div>
+<div class="tool-callout"><strong>ابدأ من هنا</strong><p>كل أداة موضّح جنبها نوع الوصول: مجانية، أو Free Tier بحدود، أو رصيد تجريبي. راجع شروط الخطة قبل الاعتماد عليها في مشروع مدفوع.</p></div>
+<div class="tool-search-wrap"><input id="toolSearch" class="tool-search" type="search" placeholder="ابحث عن أداة أو وظيفة... (مثلاً: lesson plan)"></div>
+<div class="tool-category"><div class="section-head"><div><h2>AI for Lesson Planning</h2><p>تخطيط الدروس، الأهداف، أوراق العمل والتقييم.</p></div><span class="eyebrow">TEACHER TOOLS</span></div>
+<div class="tool-grid">
+<article class="tool-card" data-search="magicschool lesson plan quiz worksheet rubric teacher free"><div class="tool-card-top"><span class="tool-icon">MS</span><span class="plan-tag free">Free forever</span></div><h3>MagicSchool AI</h3><p>منصة متخصصة للمعلمين: خطط دروس، Worksheets، Quizzes، Rubrics وأكثر من 80 أداة.</p><div class="tool-meta"><b>الخطة المجانية:</b> 80+ أداة؛ التوليد غير محدود في Plus فقط.</div><a href="https://www.magicschool.ai/pricing" target="_blank" rel="noopener">الموقع والخطط الرسمية ↗</a></article>
+<article class="tool-card" data-search="khanmigo lesson planning classroom activities free khan academy"><div class="tool-card-top"><span class="tool-icon">K</span><span class="plan-tag free">Free for teachers*</span></div><h3>Khanmigo</h3><p>مساعد للمعلم في تخطيط الأسبوع، أنشطة الصف، وتقارير التقدم.</p><div class="tool-meta"><b>الخطة المجانية:</b> وصول مجاني للمعلمين حسب شروط الإتاحة والتحقق الجغرافي.</div><a href="https://www.khanmigo.ai/teachers" target="_blank" rel="noopener">صفحة المعلمين ↗</a></article>
+<article class="tool-card" data-search="brisk teaching lesson plan generator chrome extension standards free"><div class="tool-card-top"><span class="tool-icon">B</span><span class="plan-tag free">Free tool</span></div><h3>Brisk Teaching</h3><p>مولّد خطط دروس متعدد المواد واللغات والمراحل، مع أهداف وأنشطة وتقييمات.</p><div class="tool-meta"><b>الخطة المجانية:</b> مولّد الدروس متاح مجانًا؛ بعض الخصائص الأخرى قد تختلف.</div><a href="https://www.briskteaching.com/ar-eg/ai-tools/lesson-plan-generator" target="_blank" rel="noopener">جرّب Lesson Plan Generator ↗</a></article>
+<article class="tool-card" data-search="eduaide lesson plans worksheets organizers games assessments credits free"><div class="tool-card-top"><span class="tool-icon">E</span><span class="plan-tag limited">8 resources / month</span></div><h3>Eduaide.AI</h3><p>قوالب منظمة لخطط الدروس، الأنشطة، أوراق العمل، الألعاب والتقييمات.</p><div class="tool-meta"><b>الخطة المجانية:</b> حتى 8 موارد شهريًا (24 credits)، بدون بطاقة.</div><a href="https://www.eduaide.ai/pricing" target="_blank" rel="noopener">الأسعار والتفاصيل ↗</a></article>
+<article class="tool-card" data-search="diffit differentiated reading worksheets classroom content free"><div class="tool-card-top"><span class="tool-icon">D</span><span class="plan-tag limited">Free with limits</span></div><h3>Diffit</h3><p>تحويل موضوع أو نص إلى مواد تعليمية متدرجة، وموارد قابلة للتحرير والطباعة.</p><div class="tool-meta"><b>الخطة المجانية:</b> إنشاء موارد بحدود، وتصدير PDF وطباعة ومشاركة.</div><a href="https://web.diffit.me/pricing" target="_blank" rel="noopener">الخطة المجانية ↗</a></article>
+<article class="tool-card" data-search="studyplanit lesson plan curriculum questions homework quiz free"><div class="tool-card-top"><span class="tool-icon">SP</span><span class="plan-tag free">Free platform</span></div><h3>StudyPlanIt</h3><p>من التخطيط إلى الأسئلة والواجبات والاختبارات ومتابعة تعلم الطلاب في منصة واحدة.</p><div class="tool-meta"><b>الخطة المجانية:</b> المنصة مجانية؛ AI drafting له حصة شهرية تتجدد.</div><a href="https://studyplanit.com/" target="_blank" rel="noopener">ابدأ مجانًا ↗</a></article>
+<article class="tool-card" data-search="teachquill teacher lesson planning worksheets rubrics daily credits"><div class="tool-card-top"><span class="tool-icon">TQ</span><span class="plan-tag limited">30 daily credits</span></div><h3>TeachQuill</h3><p>مساعد للمعلم لإنشاء خطط الدروس، أوراق العمل، Rubrics والتقييم والتغذية الراجعة.</p><div class="tool-meta"><b>الخطة المجانية:</b> 30 رصيدًا يوميًا حسب الموقع الرسمي.</div><a href="https://teachquill.com/" target="_blank" rel="noopener">جرّب الأدوات ↗</a></article>
+<article class="tool-card" data-search="schai arabic english lesson planner worksheets slides free teacher"><div class="tool-card-top"><span class="tool-icon">S</span><span class="plan-tag free">Free teacher plan</span></div><h3>SchAI</h3><p>منصة ثنائية اللغة عربي/إنجليزي لتخطيط الدروس والشرائح وأوراق العمل والتقييم.</p><div class="tool-meta"><b>الخطة المجانية:</b> خطة أساسية للمعلم؛ عرض تأسيسي مجاني معلن حتى أغسطس 2027 بشروطه.</div><a href="https://www.schai.app/" target="_blank" rel="noopener">الموقع الرسمي ↗</a></article>
+</div></div>
+<div class="tool-category"><div class="section-head"><div><h2>AI Video Creation</h2><p>إنشاء الفيديو، المونتاج، الـAI Avatars والشرح المرئي.</p></div><span class="eyebrow">VIDEO STUDIO</span></div>
+<div class="tool-grid">
+<article class="tool-card" data-search="clipchamp video editor subtitles voiceover 1080p free no watermark"><div class="tool-card-top"><span class="tool-icon">C</span><span class="plan-tag free">Free · 1080p</span></div><h3>Microsoft Clipchamp</h3><p>مونتاج فيديو كامل مع AI subtitles وVoiceover وإزالة الصمت وأدوات تحرير أساسية.</p><div class="tool-meta"><b>الخطة المجانية:</b> تصدير حتى 1080p بدون Watermark.</div><a href="https://clipchamp.com/en/pricing/" target="_blank" rel="noopener">افتح Clipchamp ↗</a></article>
+<article class="tool-card" data-search="capcut video editor ai video generation captions templates free"><div class="tool-card-top"><span class="tool-icon">CC</span><span class="plan-tag limited">Free + limited AI</span></div><h3>CapCut</h3><p>ممتاز للمونتاج العمودي، Captions، القوالب، والمؤثرات؛ وبعض موديلات توليد الفيديو لها حدود.</p><div class="tool-meta"><b>الخطة المجانية:</b> أدوات تحرير أساسية وتجارب محدودة لبعض مولدات AI؛ الإتاحة تختلف حسب الحساب والمنطقة.</div><a href="https://www.capcut.com/tools/ai-video-generator" target="_blank" rel="noopener">افتح AI Video Generator ↗</a></article>
+<article class="tool-card" data-search="canva magic video templates clips photos free video editor"><div class="tool-card-top"><span class="tool-icon">Ca</span><span class="plan-tag free">Free plan</span></div><h3>Canva</h3><p>تصميم فيديوهات تعليمية وعروض ومواد بصرية؛ Magic Video يحوّل صورك ومقاطعك إلى فيديو قصير.</p><div class="tool-meta"><b>الخطة المجانية:</b> محرر وقوالب مجانية؛ رصيد AI محدود وبعض توليد الفيديو المتقدم مدفوع.</div><a href="https://www.canva.com/pricing/" target="_blank" rel="noopener">الخطط الرسمية ↗</a></article>
+<article class="tool-card" data-search="adobe express video editor templates free video social content"><div class="tool-card-top"><span class="tool-icon">Ae</span><span class="plan-tag free">Free plan</span></div><h3>Adobe Express</h3><p>قوالب فيديو، تحرير سريع، تصميم أغلفة ومحتوى سوشيال ومواد تعليمية.</p><div class="tool-meta"><b>الخطة المجانية:</b> محرر أساسي وقوالب ومكتبة مجانية؛ بعض أصول وميزات AI محدودة.</div><a href="https://www.adobe.com/express/pricing" target="_blank" rel="noopener">الأسعار الرسمية ↗</a></article>
+<article class="tool-card" data-search="heygen ai avatar talking head video free 3 videos watermark"><div class="tool-card-top"><span class="tool-icon">H</span><span class="plan-tag limited">3 videos / month</span></div><h3>HeyGen</h3><p>إنشاء فيديوهات Avatar ومقدم افتراضي يتحدث بلغات متعددة؛ مفيد لشروحات المعلمين.</p><div class="tool-meta"><b>الخطة المجانية:</b> 3 فيديوهات شهريًا حتى دقيقة، مع Watermark.</div><a href="https://www.heygen.com/pricing" target="_blank" rel="noopener">الخطط الرسمية ↗</a></article>
+<article class="tool-card" data-search="pika ai video generator free credits no watermark commercial license"><div class="tool-card-top"><span class="tool-icon">P</span><span class="plan-tag limited">Free · no monthly credits</span></div><h3>Pika</h3><p>توليد مقاطع قصيرة من النص والصور وتجربة نماذج فيديو مختلفة.</p><div class="tool-meta"><b>الخطة المجانية:</b> لا Watermark، لكن لا يوجد رصيد شهري متجدد؛ يلزم شراء Credits للتوليد، ولا توجد رخصة تجارية بالخطة المجانية.</div><a href="https://pika.art/pricing" target="_blank" rel="noopener">راجع الرصيد والخطط ↗</a></article>
+<article class="tool-card" data-search="runway ai video generator free credits watermark one time"><div class="tool-card-top"><span class="tool-icon">R</span><span class="plan-tag limited">125 one-time credits</span></div><h3>Runway</h3><p>أدوات توليد فيديو وصور بالذكاء الاصطناعي مناسبة للتجارب البصرية المتقدمة.</p><div class="tool-meta"><b>الخطة المجانية:</b> 125 رصيدًا لمرة واحدة، والمخرجات المجانية عليها Watermark.</div><a href="https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details" target="_blank" rel="noopener">تفاصيل الخطة المجانية ↗</a></article>
+</div></div>
+<div class="notice">تنبيه للمدرسين: خطط الأدوات وحدود الاستخدام قد تتغير حسب الدولة والحساب والتاريخ. لا ترفع بيانات طلاب أو ملفات مدرسية حساسة إلى خدمة خارجية قبل مراجعة سياسة الخصوصية وموافقة المدرسة عند الحاجة.</div>
+<div class="prompt-entry"><div><strong>عايز Prompt جاهز بدل ما تبدأ من الصفر؟</strong><p>افتح مكتبة الـPrompts الخاصة بـ AI Academy بالعربي، اختار المهمة وانسخ الأمر مباشرة.</p></div><button class="prompt-open" data-view="prompts">افتح Prompt Library ↗</button></div>
+</section>
+<section class="view" id="view-prompts">
+<div class="view-intro"><div class="eyebrow">ACADEMY ORIGINAL PROMPTS</div><h1>Prompt Library</h1><p>مكتبة أوامر عملية مصممة للمعلمين. غيّر البيانات بين الأقواس حسب صفك وموضوعك، ثم انسخ الـPrompt واستخدمه في ChatGPT أو Gemini أو أي مساعد مناسب.</p></div>
+<div class="tool-callout"><strong>طريقة الاستخدام</strong><p>انسخ الـPrompt كاملًا، واستبدل كل جزء بين [ ] ببيانات درسك. راجع المنهج والمعلومات العلمية قبل استخدام الناتج مع الطلاب.</p></div>
+<div class="tool-search-wrap"><input id="promptSearch" class="tool-search" type="search" placeholder="ابحث في المكتبة: lesson plan, worksheet, video..."></div>
+<div class="prompt-grid">
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">01 · LESSON DESIGN</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>خطة درس احترافية – 5E Model</h3><p>لإعداد خطة درس منظمة وفق Engage, Explore, Explain, Elaborate, Evaluate.</p><pre class="prompt-text">Act as an expert instructional designer and subject teacher. Create a complete 5E lesson plan for:
+Subject: [SUBJECT]
+Grade/Year: [GRADE]
+Topic: [TOPIC]
+Curriculum: [CAMBRIDGE / NATIONAL / OTHER]
+Lesson duration: [MINUTES]
+Learning objectives: [OBJECTIVES]
+Prior knowledge: [PRIOR KNOWLEDGE]
+
+Include: measurable learning outcomes, key vocabulary, required resources, a timed 5E sequence (Engage, Explore, Explain, Elaborate, Evaluate), teacher actions, student actions, differentiation for support/core/challenge, formative assessment questions with answers, misconceptions to address, and a short exit ticket. Keep the timing realistic and make every activity directly support an objective. Present the result in a clear table. Do not invent curriculum codes; flag anything that needs teacher verification.</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">02 · DIFFERENTIATION</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>ثلاثة مستويات لنفس الدرس</h3><p>تكييف الشرح والأنشطة للطلاب بمستويات مختلفة من غير تغيير هدف التعلم.</p><pre class="prompt-text">You are a specialist in inclusive teaching. Adapt this lesson for three groups while keeping the same core learning objective.
+Subject/topic: [TOPIC]
+Grade: [GRADE]
+Learning objective: [OBJECTIVE]
+Original task/material: [PASTE TASK OR TEXT]
+
+Create:
+1) Support: simpler language, chunked instructions, vocabulary scaffold, one worked example.
+2) Core: age-appropriate independent task.
+3) Challenge: deeper reasoning, application or evaluation task.
+For each group, provide success criteria and one quick check for understanding. Avoid labelling students permanently. Keep scientific facts and curriculum expectations accurate.</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">03 · WORKSHEET</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>ورقة عمل + Answer Key</h3><p>إنشاء Worksheet متدرجة ومتوازنة مع نموذج إجابة واضح.</p><pre class="prompt-text">Act as an experienced [SUBJECT] teacher and assessment writer. Create a printable worksheet for Year [YEAR], topic [TOPIC], aligned to these objectives: [OBJECTIVES].
+Include:
+- 5 recall and vocabulary questions
+- 5 application questions
+- 3 reasoning / explain-why questions
+- 2 challenge questions
+- A mix of multiple choice, short answer, labelling and data interpretation where appropriate
+- Marks beside each question and a total mark
+- A separate answer key with concise marking points
+Use age-appropriate wording, avoid ambiguous questions, and ensure every answer is scientifically or academically correct. Do not include content beyond the stated objectives.</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">04 · ASSESSMENT</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>أسئلة تقييم تكشف الفهم الحقيقي</h3><p>أسئلة تشخيصية وFormative Assessment مع تحليل الأخطاء الشائعة.</p><pre class="prompt-text">Design a formative assessment for [GRADE] students studying [TOPIC].
+Learning objectives: [OBJECTIVES]
+Generate:
+- 3 diagnostic questions to reveal prior knowledge
+- 5 hinge questions with plausible misconceptions as distractors
+- 3 application questions using a new context
+- 2 higher-order reasoning questions
+For every question provide the correct answer, the misconception behind each wrong option, and what the teacher should do next depending on student responses. Keep questions unambiguous and suitable for the students' age.</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">05 · EXPLAINER VIDEO</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>سكريبت فيديو تعليمي قصير</h3><p>تحويل مفهوم دراسي إلى فيديو قصير بجمل واضحة ومشاهد قابلة للإنتاج.</p><pre class="prompt-text">You are an educational video scriptwriter. Write a [60–90]-second explainer video for [GRADE] students about [TOPIC].
+Learning goal: [ONE CLEAR OUTCOME]
+Language: clear conversational Arabic, with essential scientific terms in English.
+Create 6–8 scenes. For each scene provide:
+1. Duration (5–12 seconds)
+2. Exact voiceover
+3. On-screen text (maximum 8 words)
+4. Visual direction for the scene
+5. An AI image/video generation prompt in English
+Start with a strong curiosity hook. Use one idea per scene, accurate visuals, simple analogies, and a memorable recap. Do not add unsupported facts or overcrowd the screen.</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">06 · STORYBOARD</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>Storyboard جاهز للإنتاج</h3><p>تخطيط بصري للمشاهد قبل الدخول إلى أدوات توليد الصور والفيديو.</p><pre class="prompt-text">Act as a professional educational film director and storyboard artist. Build a storyboard for a [DURATION]-second educational video about [TOPIC] for [GRADE].
+Visual style: [3D animation / clean scientific infographic / realistic classroom].
+For each shot specify: shot number, duration, camera framing and movement, subject/action, background, lighting, on-screen labels, voiceover, transition, and a detailed English prompt for the visual generator.
+Maintain visual consistency across all scenes: same characters, colour palette, proportions and setting. Prioritise scientific accuracy and visual clarity. Avoid text inside generated images unless explicitly requested.</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">07 · PRESENTATION</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>عرض تقديمي تفاعلي</h3><p>هيكل Slides فيه شرح وأنشطة وأسئلة، مش مجرد شرائح مليانة كلام.</p><pre class="prompt-text">Create a professional teaching presentation outline for [TOPIC], Year [GRADE], duration [LESSON TIME].
+Audience: [STUDENT PROFILE]
+Learning objectives: [OBJECTIVES]
+Build 8–10 slides. For each slide provide: a short title, no more than 3 concise bullets, suggested visual, teacher explanation notes, and one student interaction where useful. Include a retrieval-practice starter, one misconception check, a worked example, guided practice, an independent task and a final exit question. Use a clean modern visual style and keep terminology consistent with [CURRICULUM].</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">08 · SCIENCE VISUAL</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>صورة علمية تعليمية دقيقة</h3><p>Prompt لصناعة Visual واضح يصلح للشرح أو ورقة العمل.</p><pre class="prompt-text">Create a scientifically accurate educational visual explaining [SCIENCE CONCEPT] for [GRADE] students.
+Visual format: [labelled diagram / cutaway / exploded view / process infographic].
+Show only the essential structures and relationships. Use correct proportions where scientifically meaningful, clear separation of components, a restrained classroom-friendly colour palette, uncluttered composition and a plain light background. Leave clean space for labels to be added later. Do not invent structures, arrows, measurements or labels. No decorative text, watermark or unrelated objects. The final image must make [LEARNING OBJECTIVE] easier to understand.</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">09 · TEACHER REFLECTION</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>تحليل الدرس بعد التنفيذ</h3><p>تحويل نتائج الحصة إلى خطوات تحسين عملية للحصة القادمة.</p><pre class="prompt-text">Act as an instructional coach. Analyse this lesson reflection without judging the teacher.
+Lesson/topic: [TOPIC]
+Intended outcomes: [OBJECTIVES]
+What happened: [OBSERVATIONS]
+Student evidence: [EXIT TICKETS / WORK SAMPLES / RESPONSES]
+Identify: which objectives were achieved, evidence of learning, misconceptions or gaps, which teaching move worked and why, who may need additional support, and three practical adjustments for the next lesson. Separate observed evidence from assumptions. End with one measurable next-step target.</pre></article>
+<article class="prompt-card"><div class="prompt-top"><span class="prompt-type">10 · RESOURCE DESIGN</span><button class="copy-prompt">انسخ الـPrompt</button></div><h3>حزمة موارد لوحدة دراسية</h3><p>خطة متكاملة من Lesson Plan إلى Worksheet وQuiz وRevision Sheet.</p><pre class="prompt-text">You are a curriculum resource designer. Build a coherent resource pack for [SUBJECT], Year [GRADE], unit [UNIT/TOPIC], using [CURRICULUM/SPECIFICATION].
+First list the learning objectives and prerequisite knowledge. Then create:
+1. A lesson sequence with timings
+2. A student worksheet
+3. A short quiz with answer key
+4. A revision summary
+5. A vocabulary list
+6. A practical or project idea if suitable
+Show which objective each resource assesses. Use consistent terminology and difficulty progression. Flag any curriculum mapping that requires checking against the official specification. Do not fabricate syllabus references.</pre></article>
+</div>
+<div class="notice">هذه Prompts أصلية من إعداد AI Academy بالعربي كنقطة بداية احترافية. راجع المخرجات وعدّلها بما يتفق مع المنهج والمرحلة وسياق طلابك.</div>
+</section><section class="view" id="view-resources"><div class="view-intro"><div class="eyebrow">LEARNING LIBRARY</div><h1>المكتبة والموارد</h1><p>مكان واحد لملفات التدريب وأوراق العمل والمواد المساعدة.</p></div>
 <a class="list-card" href="phase-01.html"><div class="quick-icon">▤</div><div><strong>مواد المنهج الحالي</strong><p>افتح صفحة المنهج للاطلاع على المواد المنشورة.</p></div><span>←</span></a>
 <div class="notice">سيتم عرض ملفات PDF وأوراق العمل وروابط الموارد هنا عند إضافتها إلى الأكاديمية.</div></section>
 <section class="view" id="view-quizzes"><div class="view-intro"><div class="eyebrow">PRACTICE & ASSESSMENT</div><h1>الاختبارات والتدريب</h1><p>اختبر فهمك وطبّق ما تتعلمه من خلال أنشطة قصيرة.</p></div><div class="list-card"><div class="quick-icon">✓</div><div><strong>الاختبارات التفاعلية</strong><p>سيتم تفعيل الاختبارات مع نشر الوحدات التدريبية.</p></div><span>قريباً</span></div></section>
@@ -118,6 +227,12 @@ main{padding-top:28px}.welcome-row{display:flex;justify-content:space-between;al
   if(el.tagName==='A')e.preventDefault();
   showView(name);
  }));
+
+ const toolSearch=document.getElementById('toolSearch');
+ if(toolSearch)toolSearch.addEventListener('input',()=>{const q=toolSearch.value.toLowerCase();document.querySelectorAll('.tool-card').forEach(card=>card.hidden=!card.innerText.toLowerCase().includes(q)&&!(card.dataset.search||'').includes(q));});
+ const promptSearch=document.getElementById('promptSearch');
+ if(promptSearch)promptSearch.addEventListener('input',()=>{const q=promptSearch.value.toLowerCase();document.querySelectorAll('.prompt-card').forEach(card=>card.hidden=!card.innerText.toLowerCase().includes(q));});
+ document.querySelectorAll('.copy-prompt').forEach(btn=>btn.addEventListener('click',async()=>{const text=btn.closest('.prompt-card').querySelector('.prompt-text').innerText;try{await navigator.clipboard.writeText(text);btn.textContent='تم النسخ ✓';btn.classList.add('copied');setTimeout(()=>{btn.textContent='انسخ الـPrompt';btn.classList.remove('copied');},1800);}catch(e){const area=document.createElement('textarea');area.value=text;document.body.appendChild(area);area.select();document.execCommand('copy');area.remove();btn.textContent='تم النسخ ✓';setTimeout(()=>btn.textContent='انسخ الـPrompt',1800);}}));
  const year=document.getElementById('year'); if(year)year.textContent=new Date().getFullYear();
  let installPrompt;
  const installButton=document.getElementById('installApp');
