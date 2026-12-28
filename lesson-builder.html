@@ -48,6 +48,9 @@
 <label class="field">ملاحظات إضافية · Teacher Notes<textarea id="notes" placeholder="احتياجات الفصل، تصورات خاطئة متوقعة، قيود أو متطلبات إضافية..."></textarea></label>
 <label class="field wide checkrow"><input type="checkbox" id="includeKey" checked> أضف نموذج إجابة ومعايير تصحيح للأسئلة.</label>
 <label class="field wide checkrow"><input type="checkbox" id="includeTiming" checked> اجعل توقيت مراحل الدرس مجموعًا بدقة إلى مدة الحصة.</label>
+<label class="field wide checkrow"><input type="checkbox" id="includeTeacherGuide" checked> أنشئ Teacher Guide كاملًا للمعلم.</label>
+<label class="field wide checkrow"><input type="checkbox" id="includeWorksheet" checked> أنشئ Student Worksheet مستقلة قابلة للطباعة، بدون إظهار الإجابات للطلاب.</label>
+<label class="field wide checkrow"><input type="checkbox" id="includeSlides" checked> أنشئ Classroom Presentation بخطة شرائح وملاحظات للمعلم.</label>
 </div><div class="actions"><button class="btn secondary prev" type="button">→ السابق</button><button class="btn primary" id="build" type="submit">إنشاء خطة الدرس ✦</button></div></section>
 <section class="stage hidden" data-stage="3"><h2>Your Lesson Blueprint</h2><p class="sub">راجع ملخص الدرس والـPrompt الناتج. انسخه إلى أداة AI للحصول على مسودة مفصلة، ثم راجع دقة المحتوى وملاءمته لمنهجك.</p><div class="result"><div id="summary" class="notice"></div><pre id="output" class="result-box"></pre><div class="actions"><button type="button" class="btn primary" id="copy">نسخ الـPrompt</button><button type="button" class="btn secondary" id="download">تنزيل كملف TXT</button><button type="button" class="btn secondary" id="restart">إعداد درس جديد</button></div><p class="small">ملاحظة: مطابقة المعايير الرسمية تعتمد على دقة الكود أو النص المرجعي الذي يقدمه المعلم. لا تعتبر هذه المسودة اعتمادًا رسميًا للمنهج.</p></div></section>
 </form>
@@ -60,7 +63,7 @@ function show(n){current=n;stages.forEach((s,i)=>s.classList.toggle('hidden',i!=
 function val(id){return $(id).value.trim()||'Not specified';}
 document.querySelectorAll('.next').forEach(b=>b.addEventListener('click',()=>{const required=[...stages[current].querySelectorAll('[required]')];const invalid=required.find(x=>!x.value.trim());if(invalid){invalid.focus();invalid.reportValidity();return;}show(Math.min(current+1,2));}));
 document.querySelectorAll('.prev').forEach(b=>b.addEventListener('click',()=>show(Math.max(current-1,0))));
-$('lessonForm').addEventListener('submit',e=>{e.preventDefault();const duration=val('duration');const subject=val('subject');const curriculum=val('curriculum');const key=$('includeKey').checked;const timing=$('includeTiming').checked;
+$('lessonForm').addEventListener('submit',e=>{e.preventDefault();const duration=val('duration');const subject=val('subject');const curriculum=val('curriculum');const key=$('includeKey').checked;const timing=$('includeTiming').checked;const teacherGuide=$('includeTeacherGuide').checked;const worksheet=$('includeWorksheet').checked;const slides=$('includeSlides').checked;
 const prompt=`You are an experienced ${subject} teacher, curriculum specialist and instructional designer. Create a complete, inclusive, classroom-ready lesson plan using the information below. Do not assume curriculum details that were not provided.
 
 LESSON CONTEXT
@@ -98,6 +101,11 @@ REQUIRED OUTPUT
 7. Include formative assessment and an Exit Ticket.
 8. Include homework or an extension task consistent with the selected preference.
 9. Provide a teacher review checklist.
+${teacherGuide?'10. TEACHER GUIDE: Present the complete lesson plan as a teacher-facing guide, including preparation, board plan, teacher explanations, anticipated responses, classroom management and a concise post-lesson reflection. Keep it aligned with the timed sequence.':''}
+${worksheet?'11. STUDENT WORKSHEET: Create a separate, print-ready student handout for this exact lesson. Include clear student instructions, a suitable mix of tasks (recall, understanding and application), space or prompts for responses, and any required blank diagram/table. Do NOT place answers on the student copy. Then provide a separate teacher-only worksheet answer key and marking guidance. Keep difficulty age-appropriate and aligned to the lesson outcomes.':''}
+${slides?'12. CLASSROOM PRESENTATION: Create a slide-by-slide presentation outline (normally 8–10 slides, adjusted to lesson duration) with slide title, concise on-slide text, suggested visual/diagram, and teacher speaker notes. Include a starter, explanation, activity instructions, checks for understanding and a closing/exit-ticket slide. Do not invent external image sources; describe visuals that the teacher can create or source.':''}
+
+DELIVERABLE CONSISTENCY: All selected materials must use the same learning outcomes, terminology, factual content, examples and lesson sequence. The worksheet must be usable independently by students; keep all answers and marking notes in a clearly separated teacher-only section. Presentation timings must fit within the stated lesson duration. Do not claim that an actual PPTX file has been created; provide slide content unless a file-generation tool is explicitly available.
 
 ${key?'ANSWER KEY: Provide model answers, marking points and acceptable alternatives for all generated assessment questions.':'Do not provide a full answer key unless essential; clearly identify questions requiring teacher marking.'}
 ${timing?'TIMING: Ensure all lesson segments add up exactly to the stated lesson duration.':'Provide suggested timings and clearly label them as adjustable.'}
