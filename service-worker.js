@@ -1,8 +1,9 @@
-const CACHE_NAME = "ai-academy-v8";
+const CACHE_NAME = "ai-academy-v9";
 const CORE_FILES = [
   "./",
   "./index.html",
   "./app.html",
+  "./lesson-builder.html",
   "./phase-01.html",
   "./lesson-01.html",
   "./showcase.html",
