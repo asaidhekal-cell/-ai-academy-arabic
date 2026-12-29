@@ -15,7 +15,14 @@ Arabic-first learning platform for teachers and educators.
 - `offline.html`: offline fallback page
 - `styles.css` and `script.js`: shared design system and interactions
 - `phase-01.html`, `lesson-01.html`, `showcase.html`: current learning and showcase pages
+- `CURRICULUM-MASTER.md`: master curriculum and learner-experience specification
 - `assets/app-icon.svg`: app icon
+
+## Learning experience
+- The eight-module master curriculum is documented in `CURRICULUM-MASTER.md`.
+- The Academy uses the T.E.A.C.H. learning sequence: Target, Explain, Apply, Check, Handover.
+- `lesson-builder.html` is a prompt-building tool; it does not call an AI model or generate lesson content itself.
+- Science is the first worked application track; the core program is designed for teachers across subjects and stages.
 
 ## Current app status
 The PWA shell and learning-portal interface are implemented. The portal shows the planned Free and Premium learning areas, but it is currently a static front-end:
