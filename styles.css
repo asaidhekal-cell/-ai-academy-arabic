@@ -51,3 +51,15 @@
 .install-app{display:inline-block;padding:11px 18px;border:1px solid #d5b58e;background:transparent;color:var(--cream);font:700 11px var(--sans);cursor:pointer}
 .install-app[hidden]{display:none}
 .install-app:hover{background:#ffffff12}
+
+
+/* Single clean masthead: hide the duplicate navigation baked into the hero artwork */
+.hero-poster{overflow:hidden}
+.hero-poster img{
+  clip-path:inset(14% 0 0 0);
+  margin-top:-14%;
+  margin-bottom:-14%;
+}
+@media (orientation:landscape) and (max-width:1100px){
+  .hero-poster img{clip-path:inset(14% 0 0 0);margin-top:-14%;margin-bottom:-14%}
+}
