@@ -1,4 +1,4 @@
-const CACHE_NAME = "ai-academy-v12";
+const CACHE_NAME = "ai-academy-v13";
 const CORE_FILES = [
   "./",
   "./index.html",
